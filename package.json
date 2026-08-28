@@ -1,0 +1,16 @@
+{
+  "name": "kp-matching-agent",
+  "version": "1.0.0",
+  "description": "Автоподбор подрядчиков и рассылка запросов КП по госзакупкам. MVP для дз12 (курс по ИИ-агентам).",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "demo": "node index.js process && node index.js send",
+    "test": "node test.js"
+  },
+  "keywords": ["госзакупки", "КП", "пресейл", "агент", "MVP"],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

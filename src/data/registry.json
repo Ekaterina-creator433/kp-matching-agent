@@ -1,0 +1,37 @@
+[
+  {
+    "id": "p1",
+    "name": "ООО «ВолгаЭнергоПоставка»",
+    "email": "kp@volga-energo.ru",
+    "regions": ["ЦФО", "ПФО"],
+    "profile": ["оборудование"]
+  },
+  {
+    "id": "p2",
+    "name": "АО «УралПромКомплект»",
+    "email": "sales@uralprom.ru",
+    "regions": ["УФО"],
+    "profile": ["оборудование", "СМР"]
+  },
+  {
+    "id": "p3",
+    "name": "ООО «СибМонтаж»",
+    "email": "info@sibmontazh.ru",
+    "regions": ["СФО"],
+    "profile": ["СМР"]
+  },
+  {
+    "id": "p4",
+    "name": "ООО «ЭнергоТехКомплект»",
+    "email": "tender@etk.ru",
+    "regions": ["ЦФО", "ЮФО"],
+    "profile": ["оборудование"]
+  },
+  {
+    "id": "p5",
+    "name": "АО «СеверСтройСервис»",
+    "email": "zakupki@severstroy.ru",
+    "regions": ["СЗФО"],
+    "profile": ["СМР", "оборудование"]
+  }
+]
